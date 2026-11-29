@@ -1,5 +1,11 @@
 # News-28 v2 — The World in One Day (Saturday 28 November 2026)
 
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/ahh955/News-image-28/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/ahh955/News-image-28/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+
+Entry for the [news-image-20261128 bounty on make.fun](https://make.fun/bounty/news-image-20261128).
+
 A one-day newspaper front-page image for the make.fun competition
 `news-image-20261128` ($100, 50 places, closes 30 Nov 2026 07:00 WIB).
 
